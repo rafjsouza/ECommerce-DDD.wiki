@@ -42,8 +42,42 @@ Domain Expert - "Product Owner"
 Time de desenvolvimento
 - Precisa do apoio do Domain Expert para entender o processo, e as terminologias do negócio.
 
+### Linguagem Ubíqua - como extrair e definir
+- Através de reuniões e brainstorm
+- Linguagem natural, não artificial
+- Composta e refinada com o tempo
+- Fluente e única : Atende ao Domain Expert e a Equipe Técnica
+  
+Ubiqua: Usada em todo lugar  
+- User Stories e Requisitos Funcionais
+- Reuniões
+- E-mails
+- Documentação técnica
+- Documentação do cliente
+- O cliente conhece e usa
+- Os departamentos relacionados usam
+- **O código fonte usa**
 
+**Descobrir **a linguagem ubiqua  
+**Compreender **o domínio do negócio
+**Desenvolver **o modelo
  
+### Dicas Linguagem Ubíqua
+- Criar uma documentação da linguagem Ubíqua em uma wiki
+- Contratar / Escalar especialistas
+- Evitar siglas
+- Definir idioma
+- Evitar misturar idiomas, com exceção a termos técnicos como Repository. Trocar métodos GetClienteById por ObterClientePorId.
+- Sincronizar com código fonte
+
+### Onde usar linguagem Ubiqua
+- Muitas definições difíceis de entender
+- O negócio é novo e está crescendo
+- O domínio será descoberto conforme o tempo
+- A linguagem ubíqua pode mudar, mas não indefinidamente, pois a mudança implica em várias sincronizações de código e documentação
+
+
+
 
 
 
