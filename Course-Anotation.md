@@ -76,6 +76,47 @@ Ubiqua: Usada em todo lugar
 - O domínio será descoberto conforme o tempo
 - A linguagem ubíqua pode mudar, mas não indefinidamente, pois a mudança implica em várias sincronizações de código e documentação
 
+## Context Map
+### Bounded Context
+- Contexto delimitado onde um elemento tem um significado bem definido, usando a linguagem ubíqua
+- Além dos limites do context a linguagem muda, cada contexto delimitado tem sua própria linguagem ubíqua
+- Domínio dividido em uma teia de contextos interconectados, cada contexto delimitado tem sua arquitetura e implementação.
+
+### Porque dividir em vários contextos
+- Remover ambiguidade e duplicação
+- Simplificar o design dos módulos
+- Integração dos componentes externos
+
+**## Dominios e Contextos**
+**Bounded Context**
+- Cada contexto possui sua linguagem ubiqua
+- Arquitetura independente
+- Interface de Serviços
+
+### Como definir os contextos delimitados
+ - Conversa com Domain expert para entender a aplicação
+ - Identificar elementos da linguagem ubíqua com as anotações da conversa com o Domain Expert
+ - Identificar as possíveis ações
+ - Extrair os contextos
+
+### Modelo de negócio vs Modelo de Domínio
+Identificar a entidade comum entre as áreas, esse será o modelo de negócio.
+A entidade comum no modelo de negócio aparecerá em todos os contextos, porém somente com as propriedades importantes para o contexto
+A entidade é dividida em várias entidades porém pode ser persistida como uma única entidade no banco de dados.
+Pode ser também divido em vários bancos de dados por contexto, eles são identificados por ID
+Resumo: A entidade é quebrada em pedaços de acordo com seu significado no contexto.
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
