@@ -120,12 +120,47 @@ O número de contextos delimitados refletem a organização física da empresa (
 
 
 ## Tipos de relacionamento entre contextos
-**Contexto fornecedor:** Fornece dados e informações  
-**Contexto cliente:** Consome dados do fornecedor
+**Contexto fornecedor:** Fornece dados e informações  - Pode haver negociação nas mudanças - Upstream
+**Contexto cliente:** Consome dados do fornecedor - Pode haver negociação nas mudanças - Downstream
+**Contexto parceiro:** Pode consumir e forneceer dados, alterações nos parceiros influenciam os outros parceiros - Múto
+**Contexto conformista: (Geralmente contextos externos)** - Nenhuma negociação é permitida. Qualquer alteração no upstream pode quebrar sua aplicação sem aviso prévio, para isso é necessário uma camada anti-corrupção (Camada de tradução das entidades da aplicação para o contexto externo).
 **Direção do Relacionamento: **Contextos **Upstream** influenciam contextos Downstream. Essas influências afetam: binários, mudanças, cronograma.  
 É algo como supply chain, caso mude algo no contexto Upstream, o contexto Downstream precisa ser alterado.
 
+
 ![](https://snipboard.io/PvXsU6.jpg)
+
+
+               
+
+## Definindo um estilo arquitetural
+ - Entendimento do negocio
+UX, UseCases, Business, PErsistência.  
+Pattern  
+Persistência Híbrida    
+
+### Patterns
+- Transaction Script Pattern
+Cada ação do usuário executa uma ação, essa ação é trabalhada e persistida atráves de uma transação lógica (Apresentação e dados)
+
+- Table Module Pattern
+Um módulo por tabela no banco de dados
+
+- Domain Model Pattern
+Aggregate Objects - Entidade que possui diversas entidades agregadas.  
+Persistência Agnóstica - Applicação não sabe como é persistido os dados    
+Alinhada com os serviços de domínio
+
+- Onion Architecture
+Arquitetura Cebola - Clean Architecture
+Define um núcleo (Domain), que só pode ser acessado se passar por outras camadas.  
+Ex:  
+Infra -  Serviços auxiliares da aplicação como Cache, Segurança e etc. / UserInterface - Interface do usuário
+Application Services - Serviços relacionados a aplicação, não diretamente a logica de negócios
+Domain Services - Serviço de acesso aos métodos do domínio
+Domain - Dominio e camada de negocios
+
+As dependências vão sempre de cima pra baixo.
 
 
 
