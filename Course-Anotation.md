@@ -103,8 +103,26 @@ Ubiqua: Usada em todo lugar
 Identificar a entidade comum entre as áreas, esse será o modelo de negócio.
 A entidade comum no modelo de negócio aparecerá em todos os contextos, porém somente com as propriedades importantes para o contexto
 A entidade é dividida em várias entidades porém pode ser persistida como uma única entidade no banco de dados.
-Pode ser também divido em vários bancos de dados por contexto, eles são identificados por ID
+Pode ser também divido em vários bancos de dados por contexto, eles são identificados por ID 
 Resumo: A entidade é quebrada em pedaços de acordo com seu significado no contexto.
+
+## Integridade do modelo em risco
+Características que indicam que a integridade do modelo está em risco:  
+- O mesmo termo possui significado diferente entre times ou contexto
+- O mesmo termo representa elementos diferentes
+- Dependência com sistemas externos
+- Dependência com código legado
+- Áreas funcionais da aplicação são melhor tratadas separadamente
+- Entidades compartilhadas entre times e contextos correm alto risco de virar uma bola de lama ("Big Ball of Mud").
+
+A aplicação é um resultado de uma composição de múltiplos contextos.
+O número de contextos delimitados refletem a organização física da empresa (Conway's Law).
+
+
+
+
+
+
 
 
 
