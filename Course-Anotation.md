@@ -119,6 +119,15 @@ A aplicação é um resultado de uma composição de múltiplos contextos.
 O número de contextos delimitados refletem a organização física da empresa (Conway's Law).
 
 
+## Tipos de relacionamento entre contextos
+**Contexto fornecedor:** Fornece dados e informações  
+**Contexto cliente:** Consome dados do fornecedor
+**Direção do Relacionamento: **Contextos **Upstream** influenciam contextos Downstream. Essas influências afetam: binários, mudanças, cronograma.  
+É algo como supply chain, caso mude algo no contexto Upstream, o contexto Downstream precisa ser alterado.
+
+![](https://snipboard.io/PvXsU6.jpg)
+
+
 
 
 
