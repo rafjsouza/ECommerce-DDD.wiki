@@ -159,8 +159,23 @@ Infra -  Serviços auxiliares da aplicação como Cache, Segurança e etc. / Use
 Application Services - Serviços relacionados a aplicação, não diretamente a logica de negócios
 Domain Services - Serviço de acesso aos métodos do domínio
 Domain - Dominio e camada de negocios
-
 As dependências vão sempre de cima pra baixo.
+
+- Arquitetura Hexagonal (Ports and Adapters)
+![](https://snipboard.io/MWvafm.jpg)
+
+
+## Camadas sugeridas para DDD
+Presentation - Front
+Business Layer 
+ Application - Recebe e retorna informações trabalhadas para o front. Orquestra ações disparadas pelos elementos de apresentação.
+ Domain - Regras de negócio (Entidades e Processos) - Domain modal Pattern, Servicos de Dominio(Processos)
+Infrastructure - Persistencia, Segurança, Logging e Tracing, Inversion od Control, Caching, Networks
+ Isolar os detalhes de implementação.
+
+
+
+
 
 
 
