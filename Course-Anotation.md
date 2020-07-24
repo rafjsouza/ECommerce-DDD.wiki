@@ -174,6 +174,19 @@ Infrastructure - Persistencia, Segurança, Logging e Tracing, Inversion od Contr
  Isolar os detalhes de implementação.
 
 
+## Modelagem Tática (Como modelar as entidades)
+- Mapear o contexto é fundamental
+- Modelar os objetos de dominio conforme identificados na UL
+- Database Agnostic
+- Modelo deve ser fácil de persistir
+- Persistir não deve ser a única preocupação
+- A principal preocupação deve ser manter o sentido com o processo de negócio do domínio
+- Linguagem Ubíqua
+- Entender a linguagem para entender o negócio
+- Manter a linguagem do negócio alinhada com o código
+
+
+
 
 
 
