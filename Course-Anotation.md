@@ -186,6 +186,20 @@ Infrastructure - Persistencia, Segurança, Logging e Tracing, Inversion od Contr
 - Manter a linguagem do negócio alinhada com o código
 
 
+#Serviços de dominio  
+Onde ficam as ações dos requisitos permitidos e aprovadas pelos domain experts
+  
+#Repositório
+Apenas uma classe que persiste entidades e agregações.
+Trata meio de acesso ao banco e gerenciamento de connection strings
+  
+#Eventos de dominio
+Oferecem resiliencia efetiva para expressar comportamentos do mundo real
+
+
+
+
+
 
 
 
