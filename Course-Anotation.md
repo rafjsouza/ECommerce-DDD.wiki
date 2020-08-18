@@ -196,37 +196,11 @@ Trata meio de acesso ao banco e gerenciamento de connection strings
 #Eventos de dominio
 Oferecem resiliencia efetiva para expressar comportamentos do mundo real
 
+#Servicos de Dominio
+Possuem responsabilidades de negocios que não são possiveis colocar na entidade, por exemplo quandoé utilizado um repositorio
+Persistencia é feita atraves de interfaces de repositório
+É uma ação do usuário definida na linguagem obíqua, deve ser reconhecido e aprovado pelo DomainExpert
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+#Eventos de dominio
+Notificações feitas pelos services quando algo acontece e é preciso executar alguma funcionalidade fora da responsabilidade do dominio, como envio de email por exemplo. Ver MediaTR
 
